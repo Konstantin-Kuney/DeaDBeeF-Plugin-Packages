@@ -1,0 +1,4 @@
+a370381c5fad978d91a8c63f60287e38  mericlebeef-eng-playbackmenu-1.0_1.0.20261213-1_amd64.deb
+3330350f04208bbc76571543e250d7d0  mericlebeef-eng-playbackmenu-1.0-1.0.20261213-2.x86_64.rpm
+5bf16afc6ff5e2674f4b7c8d519fc48d  mericlebeef-rus-playbackmenu-1.0_1.0.20261213-1_amd64.deb
+ea0f884856a815267c06edfda0e50d65  mericlebeef-rus-playbackmenu-1.0-1.0.20261213-2.x86_64.rpm
